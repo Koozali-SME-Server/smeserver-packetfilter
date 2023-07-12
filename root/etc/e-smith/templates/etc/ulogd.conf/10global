@@ -1,0 +1,7 @@
+[global]
+nlgroup=1
+logfile=/var/log/ulogd/ulogd.log
+loglevel=5
+rmem=131071
+bufsize=150000
+

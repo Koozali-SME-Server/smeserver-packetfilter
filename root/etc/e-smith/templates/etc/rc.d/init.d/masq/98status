@@ -1,0 +1,8 @@
+ status)
+      echo $"Table: filter"
+      /sbin/iptables --list -n
+      echo $"Table: nat"
+      /sbin/iptables -t nat --list -n
+      echo $"Table: mangle"
+      /sbin/iptables -t mangle --list -n
+      ;;

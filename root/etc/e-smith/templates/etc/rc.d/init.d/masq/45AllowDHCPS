@@ -1,0 +1,9 @@
+{
+    my $status = $dhcpd{status} || 'disabled';
+    if ($status eq 'enabled')
+    {
+	$OUT .= <<'HERE';
+    /sbin/iptables --append INPUT -p udp --sport 67:68 -i $INTERNALIF -j ACCEPT
+HERE
+    }
+}

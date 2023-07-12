@@ -1,0 +1,6 @@
+    /sbin/iptables -F -t filter
+    /sbin/iptables -F -t nat
+    /sbin/iptables -F -t mangle
+    /sbin/iptables -X -t filter
+    /sbin/iptables -X -t nat
+    /sbin/iptables -X -t mangle

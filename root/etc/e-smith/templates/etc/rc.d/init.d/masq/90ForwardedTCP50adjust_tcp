@@ -1,0 +1,7 @@
+{
+    # Append all our forwarding rules.
+    foreach my $rule (@tcp_forward_acl_rules)
+    {
+        $OUT .= "$rule \$NEW_ForwardedTCP\n";
+    }
+}

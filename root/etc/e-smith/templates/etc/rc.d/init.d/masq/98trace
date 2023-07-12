@@ -1,0 +1,15 @@
+trace)
+    trace=$(/sbin/e-smith/config getprop masq Trace)
+    if [ $trace = "enabled" ]; then
+        action="stop"
+        echo "Disabling iptables-trace..."
+        /sbin/e-smith/config setprop masq Trace disabled
+    else
+        action="start"
+        echo "Enabling iptables-trace..."
+        /sbin/e-smith/config setprop masq Trace enabled
+    fi
+
+    /etc/init.d/iptables-trace $action
+    ;;
+

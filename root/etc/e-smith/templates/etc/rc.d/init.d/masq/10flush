@@ -1,0 +1,3 @@
+    /sbin/iptables --flush  FORWARD
+    /sbin/iptables --flush  INPUT
+    /sbin/iptables --flush  OUTPUT

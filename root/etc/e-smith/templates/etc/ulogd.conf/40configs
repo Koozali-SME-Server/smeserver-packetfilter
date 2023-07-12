@@ -1,0 +1,10 @@
+[ulog1]
+# denylog:
+# netlink multicast group (the same as the iptables --ulog-nlgroup param)
+nlgroup=1
+
+
+[emu1]
+file="/var/log/iptables/denylog.log"
+sync=1
+

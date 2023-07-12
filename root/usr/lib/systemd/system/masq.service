@@ -1,0 +1,18 @@
+[Unit]
+Description=masq, the Koozali SME Server firewall script 
+Before=network-pre.target
+Wants=network-pre.target
+Conflicts=iptables.service ip6tables.service ebtables.service ipset.service nftables.service firewalld.service
+
+[Service]
+Type=oneshot
+ExecStartPre=/sbin/e-smith/service-status masq
+ExecStart=/etc/rc.d/init.d/masq start
+ExecStop=/etc/rc.d/init.d/masq stop
+ExecReload=/etc/rc.d/init.d/masq adjust
+RemainAfterExit=yes
+
+
+[Install]
+WantedBy=sme-server.target
+

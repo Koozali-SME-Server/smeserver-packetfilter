@@ -1,0 +1,7 @@
+{
+    # Append our forwarding rules.
+    foreach my $rule (@udp_forward_acl_rules)
+    {
+        $OUT .= "$rule \$NEW_ForwardedUDP\n";
+    }
+}

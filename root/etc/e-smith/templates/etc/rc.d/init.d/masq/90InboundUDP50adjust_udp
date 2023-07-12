@@ -1,0 +1,7 @@
+{
+    # Append all our inbound udp rules to it.
+    foreach my $rule (@udp_acl_rules)
+    {
+	$OUT .= "$rule \$NEW_InboundUDP\n";
+    }
+}

@@ -1,0 +1,23 @@
+/var/log/ulogd/ulogd.log  \{
+    missingok
+    notifempty
+    weekly
+    compress
+    sharedscripts
+    postrotate
+        /usr/bin/systemctl restart ulogd  > /dev/null 2>&1
+    endscript
+\}
+
+/var/log/iptables/*.log \{
+    missingok
+    notifempty
+    daily
+    compress
+    sharedscripts
+    postrotate
+        /usr/bin/systemctl restart ulogd  > /dev/null 2>&1
+    endscript
+\}
+
+

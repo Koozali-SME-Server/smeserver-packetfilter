@@ -1,0 +1,4 @@
+
+#our base stack ULOG to LOGEMU
+stack=ulog1:ULOG,base1:BASE,ip2str1:IP2STR,print1:PRINTPKT,emu1:LOGEMU
+

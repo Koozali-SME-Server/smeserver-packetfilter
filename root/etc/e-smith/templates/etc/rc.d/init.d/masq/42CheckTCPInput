@@ -1,0 +1,7 @@
+    /sbin/iptables --new-chain InboundTCP
+    /sbin/iptables --new-chain InboundTCP_1
+    /sbin/iptables --append INPUT --protocol tcp --syn --jump InboundTCP
+    /sbin/iptables --append InboundTCP --protocol tcp --syn --jump InboundTCP_1
+    # Catch any returns, just in case
+    /sbin/iptables --append INPUT --protocol tcp --syn --jump denylog
+    /sbin/iptables --append InboundTCP --protocol tcp --syn --jump denylog

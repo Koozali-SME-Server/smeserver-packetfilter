@@ -1,0 +1,14 @@
+{
+# #####START MASQ#####
+# masqstart)
+#      echo ""
+#      echo -n "Starting IP Masquerading:"
+#      ## Read Masq Rules
+# #     . $CONFIG_DIR/pmfirewall.rules.masq
+#      echo "		Done!"
+#      echo ""
+#      echo "Internal: $INTERNALIF	$INTERNALNET"
+#      echo "External: $OUTERIF	$OUTERNET"
+#      echo "" ;;
+# 
+}

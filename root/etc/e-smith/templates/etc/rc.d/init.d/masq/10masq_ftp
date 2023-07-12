@@ -1,0 +1,2 @@
+/sbin/modprobe ip_nat_ftp
+/sbin/modprobe ip_conntrack_ftp

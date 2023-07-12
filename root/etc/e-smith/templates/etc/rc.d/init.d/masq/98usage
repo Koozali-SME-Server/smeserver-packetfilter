@@ -1,0 +1,6 @@
+ *)
+    echo "Usage: masq \{start|stop|restart|...\}"
+    exit 1
+
+esac
+exit 0

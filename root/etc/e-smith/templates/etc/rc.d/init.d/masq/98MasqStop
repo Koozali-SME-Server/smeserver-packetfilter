@@ -1,0 +1,8 @@
+
+masqstop)
+      echo ""
+      echo -n "Shuting down IP Masquerading:"
+      /sbin/iptables -F FORWARD
+      /sbin/iptables -P FORWARD DROP
+      echo "		Done!"
+      echo "" ;;

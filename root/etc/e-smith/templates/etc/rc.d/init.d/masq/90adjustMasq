@@ -1,0 +1,2 @@
+    /sbin/iptables --table nat --replace PostroutingOutbound 1 \
+	--source $OUTERNET -j ACCEPT

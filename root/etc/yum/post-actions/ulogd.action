@@ -1,0 +1,1 @@
+ulogd:any:/sbin/e-smith/expand-template /etc/logrotate.d/ulogd

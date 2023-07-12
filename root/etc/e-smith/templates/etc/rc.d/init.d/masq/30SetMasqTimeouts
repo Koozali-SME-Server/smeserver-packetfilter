@@ -1,0 +1,5 @@
+    # TODO - this hasn't yet been converted for iptables - does it
+    # need to be?
+
+    # set timeouts for tcp tcpfin udp
+    #/sbin/iptables --masquerading --set 14400 60 600
