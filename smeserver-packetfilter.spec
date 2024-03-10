@@ -1,10 +1,10 @@
 # $Id: e-smith-packetfilter.spec,v 1.15 2021/11/16 03:18:06 jpp Exp $
 
-Summary: e-smith server and gateway - packetfilter add-on
-%define name e-smith-packetfilter
+Summary: smeserver server and gateway - packetfilter add-on
+%define name smeserver-packetfilter
 Name: %{name}
 %define version 2.6.0
-%define release 9
+%define release 10
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -22,10 +22,14 @@ Obsoletes: e-smith-ipmasq
 AutoReqProv: no
 Requires(pre): /usr/sbin/useradd
 
+Provides: e-smith-packetfilter
 %description
-e-smith server and gateway software - packetfilter add-on
+smeserver server and gateway software - packetfilter add-on
 
 %changelog
+* Mon Mar 11 2024 rename-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.6.0-10.sme
+- Rename to smeserver-packetfilter [SME: 12359]
+
 * Wed Jul 12 2023 cvs2git.sh aka Brian Read <brianr@koozali.org> 2.6.0-9.sme
 - Roll up patches and move to git repo [SME: 12338]
 

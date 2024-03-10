@@ -1,6 +1,6 @@
-# Makefile for source rpm: e-smith-packetfilter
+# Makefile for source rpm: smeserver-packetfilter
 # $Id: Makefile,v 1.1 2016/02/05 22:13:26 stephdl Exp $
-NAME := e-smith-packetfilter
+NAME := smeserver-packetfilter
 SPECFILE = $(firstword $(wildcard *.spec))
 
 define find-makefile-common
