@@ -4,7 +4,7 @@ Summary: smeserver server and gateway - packetfilter add-on
 %define name smeserver-packetfilter
 Name: %{name}
 %define version 11.0.0
-%define release 4
+%define release 5
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -27,8 +27,11 @@ Provides: e-smith-packetfilter
 smeserver server and gateway software - packetfilter add-on
 
 %changelog
+* Fri Apr 12 2024 John Crisp <jcrisp@safeandsoundit.co.uk> 11.0.0-5.sme
+- Migrate from ULOG to NFLOG  [SME: 12557]
+
 * Thu Apr 04 2024 Brian Read <brianr@koozali.org> 11.0.0-4.sme
-- Update createlinks to create smeserver-package-update event[SME: 12579]
+- Update createlinks to create smeserver-package-update event  [SME: 12579]
 
 * Thu Apr 04 2024 Brian Read <brianr@koozali.org> 11.0.0-3.sme
 - Set license file to GPL2.0  [SME: 12577]
@@ -53,7 +56,7 @@ smeserver server and gateway software - packetfilter add-on
   Fri Apr 09 2007 --> Fri Apr 06 2007 or Mon Apr 09 2007 or Fri Apr 13 2007 or ....
 
 * Mon Nov 15 2021 Jean-Philippe Pialasse <tests@pialasse.com> 2.6.0-8.sme
-- restrict VPN networks to their interface [SME: 11640]
+- restrict VPN networks to their interface  [SME: 11640]
   remove remoteVPNSubnet property added VPNif property
 
 * Wed Apr 07 2021 Jean-Philippe Pialasse <tests@pialasse.com> 2.6.0-7.sme
@@ -99,7 +102,7 @@ smeserver server and gateway software - packetfilter add-on
 * Sun Apr 29 2007 Shad L. Lords <slords@mail.com>
 - Clean up spec so package can be built by koji/plague
 
-* Fri Apr 09 2007 Stephen Noble <support@dungog.net> 1.18.0-5
+* Mon Apr 09 2007 Stephen Noble <support@dungog.net> 1.18.0-5
 - Fix masq error in server only mode (cannot open UDPPort) [SME: 2812] 
 
 * Fri Apr 06 2007 Shad L. Lords <slords@mail.com> 1.18.0-4

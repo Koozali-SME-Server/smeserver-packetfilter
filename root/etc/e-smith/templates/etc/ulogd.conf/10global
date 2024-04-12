@@ -1,7 +1,9 @@
 [global]
+# Not necessarily required 
 nlgroup=1
+
 logfile=/var/log/ulogd/ulogd.log
-loglevel=5
+loglevel=1
 rmem=131071
 bufsize=150000
 
