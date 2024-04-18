@@ -1,7 +1,8 @@
 [global]
-# Not necessarily required 
-nlgroup=1
 
+######################################################################
+# GLOBAL OPTIONS
+######################################################################
 logfile=/var/log/ulogd/ulogd.log
 loglevel=1
 rmem=131071
