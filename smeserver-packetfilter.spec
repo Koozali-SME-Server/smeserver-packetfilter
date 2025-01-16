@@ -4,7 +4,7 @@ Summary: smeserver server and gateway - packetfilter add-on
 %define name smeserver-packetfilter
 Name: %{name}
 %define version 11.0.0
-%define release 10
+%define release 11
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -15,7 +15,6 @@ BuildRoot: /var/tmp/%{name}-%{version}-%{release}-buildroot
 BuildArchitectures: noarch
 Requires: smeserver-base >= 5.8.0-49
 Requires: ulogd >= 2.0.7-2
-Requires: daemontools
 Requires: iptables
 BuildRequires: smeserver-devtools
 Obsoletes: e-smith-ipmasq
@@ -27,6 +26,9 @@ Provides: e-smith-packetfilter
 smeserver server and gateway software - packetfilter add-on
 
 %changelog
+* Wed Jan 15 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-11.sme
+- remove Requires: daemontools [SME: 12566]
+
 * Thu Apr 18 2024 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-10.sme
 - improve ULOG to NFLOG migration [SME: 12557]
 - update post-transaction-actions to use signal-event
